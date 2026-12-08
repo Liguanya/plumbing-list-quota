@@ -76,7 +76,7 @@
     var btn = document.getElementById('bqbBtn');
     btn.textContent = '⏳ 载入基价库…';
     var s = document.createElement('script');
-    s.src = 'data/quota-base-2020.js?v=20261208h';
+    s.src = 'data/quota-base-2020.js?v=20261208i';
     s.onload = function () { btn.textContent = '📘 定额基价'; show(); };
     s.onerror = function () { btn.textContent = '📘 定额基价'; alert('基价库载入失败，请刷新后重试'); };
     document.body.appendChild(s);
